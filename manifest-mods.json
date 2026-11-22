@@ -454,10 +454,10 @@
       },
       {
         "id": "lordbosses",
-        "name": "lordbosses-0.9.7.jar",
-        "version": "0.9.7",
-        "sha256": "5d1d926391b16d41b2bb5f82bb8e3a29383f1d8b8f933f8d34eec55ced04c6fd",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/lordbosses-0.9.7.jar"
+        "name": "lordbosses-0.9.18.jar",
+        "version": "0.9.18",
+        "sha256": "db135cc09907cc03014878d2cc517c232ff4aaa4338b6cb3d933214e8abfd28a",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/lordbosses-0.9.18.jar"
       },
       {
         "id": "mcqoy",
@@ -664,17 +664,10 @@
       },
       {
         "id": "rpgprofessions",
-        "name": "rpgprofessions-0.31.21.jar",
-        "version": "0.31.21",
-        "sha256": "88d0928a1ac8b0b75321c00649cfb5865a388b51eb0d70e5bb6ffcde833657f1",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/rpgprofessions-0.31.21.jar"
-      },
-      {
-        "id": "rpgprofessions",
-        "name": "rpgprofessions-0.31.25.jar",
-        "version": "0.31.25",
-        "sha256": "0184a9b6594e0f871fc8150c66467e02798c4d4413c9572b7d3a805678f8edb5",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/rpgprofessions-0.31.25.jar"
+        "name": "rpgprofessions-0.31.27.jar",
+        "version": "0.31.27",
+        "sha256": "0b7e718fbecba5516791f88c0d473a2d55b7991bac9ddda43292b0950a87a7e4",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/rpgprofessions-0.31.27.jar"
       },
       {
         "id": "rustling_leaves",
