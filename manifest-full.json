@@ -454,10 +454,10 @@
       },
       {
         "id": "lordbosses",
-        "name": "lordbosses-0.9.36.jar",
-        "version": "0.9.36",
-        "sha256": "f6156b76dc022fda9ecb913cc2bc84d6a05cc30fac660b4a5855d1be90b40b01",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/mods/lordbosses-0.9.36.jar"
+        "name": "lordbosses-0.9.38.jar",
+        "version": "0.9.38",
+        "sha256": "f9eab86ad08989cff9f92d19ea708d4b8b81bfd20e985f59953c56a84110cb1d",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/mods/lordbosses-0.9.38.jar"
       },
       {
         "id": "mcqoy",
