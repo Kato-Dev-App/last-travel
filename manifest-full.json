@@ -664,10 +664,10 @@
       },
       {
         "id": "rpgprofessions",
-        "name": "rpgprofessions-0.31.35.jar",
-        "version": "0.31.35",
-        "sha256": "b05622c71d4c57233c1db52af65ad93ed986d5ba261212daeb8a049775b2e4a4",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/mods/rpgprofessions-0.31.35.jar"
+        "name": "rpgprofessions-0.31.39.jar",
+        "version": "0.31.39",
+        "sha256": "3ee2b4bdf043dc0bcfcbd660bc2923d6190d1bec8ba15a8de2e54a20e57bc855",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/mods/rpgprofessions-0.31.39.jar"
       },
       {
         "id": "rustling_leaves",

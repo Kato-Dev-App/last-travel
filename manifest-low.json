@@ -614,6 +614,13 @@
         "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/rpgprofessions-0.31.35.jar"
       },
       {
+        "id": "rpgprofessions",
+        "name": "rpgprofessions-0.31.39.jar",
+        "version": "0.31.39",
+        "sha256": "3ee2b4bdf043dc0bcfcbd660bc2923d6190d1bec8ba15a8de2e54a20e57bc855",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/rpgprofessions-0.31.39.jar"
+      },
+      {
         "id": "serene_shrubbery",
         "name": "SereneShrubbery-Forge-1.20.1-v2.4.0.jar",
         "version": "1.2.0",
