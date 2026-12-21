@@ -875,11 +875,11 @@
         "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/resourcepacks/Excalibur_V1.20.zip"
       },
       {
-        "id": "fluid_&_foolish_1",
-        "name": "Fluid & Foolish 1.zip",
+        "id": "fluid_&_foolish_1.0.1",
+        "name": "Fluid & Foolish 1.0.1.zip",
         "version": "1.0.0",
-        "sha256": "47370a941b21b4ccad465a9730566072566c6848a68306fd757a519b818dd83d",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/resourcepacks/Fluid%20%26%20Foolish%201.zip"
+        "sha256": "f8c06622c0d444fbc9737c590de3ccec2cad48c33771027127c3ab497bb68c64",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/full/resourcepacks/Fluid%20%26%20Foolish%201.0.1.zip"
       }
     ],
     "shaderpacks": [
