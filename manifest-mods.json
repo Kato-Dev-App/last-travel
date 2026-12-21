@@ -118,10 +118,10 @@
       },
       {
         "id": "bookofdragons",
-        "name": "bookofdragons-1.4.1-1.20.1.jar",
-        "version": "1.4.1-1.20.1",
-        "sha256": "96d81d36e8a957631485cfcbcdb089b44c693e0e1bcf057343722902c1855fb7",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/bookofdragons-1.4.1-1.20.1.jar"
+        "name": "bookofdragons-1.4.2-1.20.1.jar",
+        "version": "1.4.2-1.20.1",
+        "sha256": "359c06a1d3255379791e3bdf60e8c6776d16d74e3a9e75a8d6ae5f47358d5e86",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/bookofdragons-1.4.2-1.20.1.jar"
       },
       {
         "id": "cluttered",
@@ -244,10 +244,10 @@
       },
       {
         "id": "faunaengine",
-        "name": "faunaengine-1.1-1.20.1-forge.jar",
-        "version": "1.1",
-        "sha256": "b48e4dbf8db68bfebf1611cb25cddf3a7bc071284242cf6af39403e08ff315b0",
-        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/faunaengine-1.1-1.20.1-forge.jar"
+        "name": "faunaengine-1.3+1.20.1-forge.jar",
+        "version": "1.3",
+        "sha256": "e8c5783953a262224821ae6f69e3ac8eccf946c7fe19f7223a5e136bd8e5408c",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/mods/faunaengine-1.3%2B1.20.1-forge.jar"
       },
       {
         "id": "ferritecore",
