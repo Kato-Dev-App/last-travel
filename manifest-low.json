@@ -314,6 +314,13 @@
       },
       {
         "id": "immersivelanterns",
+        "name": "immersivelanterns-2.0.1+1.20.1-forge.jar",
+        "version": "2.0.1+1.20.1-forge",
+        "sha256": "4f2a369142cdd49d0a11bb2b5c1cdb80356761677258e083ae2357c8b8b889ea",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/immersivelanterns-2.0.1%2B1.20.1-forge.jar"
+      },
+      {
+        "id": "immersivelanterns",
         "name": "immersivelanterns-forge-1.0.6-1.20.1.jar",
         "version": "1.0.6",
         "sha256": "a05339dde22dbb188ee79f634c4737667a983474580208010cf14ea9a74a414d",
@@ -423,6 +430,20 @@
         "version": "0.9.38",
         "sha256": "f9eab86ad08989cff9f92d19ea708d4b8b81bfd20e985f59953c56a84110cb1d",
         "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/lordbosses-0.9.38.jar"
+      },
+      {
+        "id": "manyideas_core",
+        "name": "ManyIdeasCore-1.20.1-1.6.1.jar",
+        "version": "1.6.1",
+        "sha256": "34b45dfa6336e0b5d4ad3eeaef54a29c92a4a690df8c19af480c0c47debedc97",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/ManyIdeasCore-1.20.1-1.6.1.jar"
+      },
+      {
+        "id": "manyideas_doors",
+        "name": "ManyIdeasDoors-1.20.1-1.2.4.jar",
+        "version": "1.2.4",
+        "sha256": "56bc5fea5eda3c639ec76e1b8f1a87bfb288dd299907077ef731412fbad58735",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/ManyIdeasDoors-1.20.1-1.2.4.jar"
       },
       {
         "id": "mcqoy",
@@ -600,6 +621,13 @@
         "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
       },
       {
+        "id": "recipes_lib",
+        "name": "RecipesLibrary-1.20.1-2.0.2.jar",
+        "version": "2.0.2",
+        "sha256": "0e93b9b447cd65fa38fcb6177c2a91c73add2197175d15f58a9c6be6e938de25",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/RecipesLibrary-1.20.1-2.0.2.jar"
+      },
+      {
         "id": "ribbits",
         "name": "Ribbits-1.20.1-Forge-3.0.5.jar",
         "version": "1.20.1-Forge-3.0.5",
@@ -696,6 +724,13 @@
         "version": "3.0.1.11",
         "sha256": "63da472e55998162159ef3038ee9561bf5c23a4430e4155301cbecbf65d1e80a",
         "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/TerraBlender-forge-1.20.1-3.0.1.11.jar"
+      },
+      {
+        "id": "txnilib",
+        "name": "txnilib-2.1.0+1.20.1-forge.jar",
+        "version": "2.1.0+1.20.1-forge",
+        "sha256": "e84b7687721f2bec7c89e858b175ac8b27c1c3d221f07bda426eeb05a194407f",
+        "url": "https://raw.githubusercontent.com/Kato-Dev-App/last-travel/main/low/mods/txnilib-2.1.0%2B1.20.1-forge.jar"
       },
       {
         "id": "txnilib",
